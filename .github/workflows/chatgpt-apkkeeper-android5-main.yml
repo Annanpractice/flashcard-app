@@ -41,3 +41,5 @@ jobs:
           git add APK-Keeper-Android5.apk APK-Keeper-Android5.sha256
           git commit -m 'Build APK Keeper Android 5'
           git push origin HEAD:chatgpt-apk-keeper-android5
+
+# trigger
